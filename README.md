@@ -47,7 +47,7 @@ sequenceDiagram
 
 ## Quick start
 
-Requires Node.js 20+.
+Requires Node.js 22+.
 
 ```bash
 git clone https://github.com/edmonddema/crm-webhook-bridge.git
