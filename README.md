@@ -141,7 +141,7 @@ npm test          # 32 tests: signatures, mapping, retries, HTTP flow, admin aut
 npm run typecheck
 ```
 
-CI runs type-checking, tests and the build on Node 20 and 22 for every push.
+CI runs type-checking, tests and the build on Node 22 and 24 for every push.
 
 ## Design decisions and trade-offs
 
