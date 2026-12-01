@@ -1,0 +1,42 @@
+{
+  "name": "crm-webhook-bridge",
+  "version": "1.0.0",
+  "description": "A small, production-minded service that receives call-tracking webhooks, verifies and validates them, and syncs contacts and calls into HubSpot with idempotency and retries.",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "send-sample": "tsx scripts/send-sample.ts"
+  },
+  "keywords": [
+    "webhooks",
+    "hubspot",
+    "integration",
+    "typescript",
+    "express"
+  ],
+  "author": "Edmond Dema",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
